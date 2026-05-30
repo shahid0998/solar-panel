@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700;800&amp;display=swap');
+      .brand-title {
+        font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-weight: 800;
+        font-size: 64px;
+        fill: #1a4b6e;
+        letter-spacing: -0.5px;
+      }
+      .brand-subtitle {
+        font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-weight: 700;
+        font-size: 26px;
+        fill: #1a4b6e;
+        letter-spacing: 9.5px;
+      }
+      .sun-ray {
+        stroke: #3c903a;
+        stroke-width: 7;
+        stroke-linecap: round;
+        fill: none;
+      }
+      .sun-body {
+        fill: #3c903a;
+      }
+      .panel-blue {
+        fill: #1a4b6e;
+      }
+      .panel-grid {
+        stroke: #ffffff;
+        stroke-width: 4;
+        stroke-linecap: round;
+        fill: none;
+      }
+      .wave-blue {
+        fill: #1a4b6e;
+      }
+      .wave-green {
+        fill: #3c903a;
+      }
+    </style>
+  </defs>
+
+  <!-- Sun Body (Background half circle) -->
+  <!-- Centered at X=250, Y=190, Radius=75, sliced off near bottom Y=210 -->
+  <path class="sun-body" d="M 172 195 A 78 78 0 0 1 328 195 Z" />
+
+  <!-- Sun Rays (11 rays: Center vertical, 5 left, 5 right alternating long/short) -->
+  <!-- Top Center Ray -->
+  <line class="sun-ray" x1="250" y1="105" x2="250" y2="60" />
+  
+  <!-- Left Side Rays -->
+  <line class="sun-ray" x1="220" y1="110" x2="207" y2="92" />
+  <line class="sun-ray" x1="188" y1="126" x2="168" y2="98" />
+  <line class="sun-ray" x1="165" y1="154" x2="148" y2="140" />
+  <line class="sun-ray" x1="147" y1="190" x2="120" y2="175" />
+  <line class="sun-ray" x1="139" y1="230" x2="114" y2="225" />
+
+  <!-- Right Side Rays -->
+  <line class="sun-ray" x1="280" y1="110" x2="293" y2="92" />
+  <line class="sun-ray" x1="312" y1="126" x2="332" y2="98" />
+  <line class="sun-ray" x1="335" y1="154" x2="352" y2="140" />
+  <line class="sun-ray" x1="353" y1="190" x2="380" y2="175" />
+  <line class="sun-ray" x1="361" y1="230" x2="386" y2="225" />
+
+  <!-- Solar Panel Structure -->
+  <!-- Stem/Post -->
+  <polygon class="panel-blue" points="244,215 256,215 258,245 242,245" />
+  <rect class="panel-blue" x="238" y="240" width="24" height="6" rx="1" />
+
+  <!-- Solar Panel Trapezoid (Perspective) -->
+  <polygon class="panel-blue" points="185,160 315,160 335,215 165,215" />
+
+  <!-- Panel White Grid Lines -->
+  <!-- Horizontal central divider -->
+  <line class="panel-grid" x1="172" y1="187" x2="328" y2="187" />
+  <!-- Vertical dividers mapping perspective -->
+  <line class="panel-grid" x1="228" y1="160" x2="215" y2="215" />
+  <line class="panel-grid" x1="272" y1="160" x2="285" y2="215" />
+
+  <!-- Lower Landscape Waves (Landscape horizons) -->
+  <!-- Blue horizon wave -->
+  <path class="wave-blue" d="M 105 258 C 170 215, 330 215, 395 258 C 320 236, 180 236, 105 258 Z" />
+  
+  <!-- Green horizon wave (leaf shape intersecting at bottom) -->
+  <path class="wave-green" d="M 135 261 C 180 248, 320 248, 365 261 C 300 298, 200 298, 135 261 Z" />
+
+  <!-- Text Branding -->
+  <text x="250" y="370" text-anchor="middle" class="brand-title">KASHMIR</text>
+  <text x="252" y="416" text-anchor="middle" class="brand-subtitle">SOLAR POWER</text>
+</svg>

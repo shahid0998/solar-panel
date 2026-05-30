@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kashmir Solar Power - Premium, snow-resilient smart solar systems designed for Kashmiri homes, farms, and businesses. Save on bills and beat winter power cuts.">
+  <meta name="keywords" content="solar kashmir, solar panel srinagar, kashmir solar power, jk solar subsidy, off grid battery kashmir, solar panels kashmir">
+  <title>Kashmir Solar Power | Clean, Resilient Energy for the Valley</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Core Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- GSAP Animation Library -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header class="main-header">
+    <div class="header-container">
+      <a href="#" class="logo-link">
+        <img src="logo.svg" alt="Kashmir Solar Power Logo" class="header-logo">
+      </a>
+
+      <!-- Desktop Nav Menu -->
+      <nav class="desktop-nav">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#benefits">Why Solar</a></li>
+          <li><a href="#calculator">Savings Calculator</a></li>
+          <li><a href="#products">Solutions</a></li>
+          <li><a href="#faq">FAQs</a></li>
+          <li><a href="#contact" class="btn btn-secondary">Get Free Quote</a></li>
+        </ul>
+      </nav>
+
+      <!-- Mobile Menu Toggle Button -->
+      <button class="mobile-menu-toggle" id="menuToggleBtn" aria-label="Toggle Navigation Menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Nav Overlay -->
+  <div class="mobile-nav-overlay" id="mobileNav">
+    <nav class="mobile-nav-links">
+      <ul>
+        <li><a href="#home" class="mobile-link">Home</a></li>
+        <li><a href="#benefits" class="mobile-link">Why Solar</a></li>
+        <li><a href="#calculator" class="mobile-link">Savings Calculator</a></li>
+        <li><a href="#products" class="mobile-link">Solutions</a></li>
+        <li><a href="#faq" class="mobile-link">FAQs</a></li>
+        <li><a href="#contact" class="mobile-link btn btn-primary">Get Free Quote</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="hero-container">
+        <div class="hero-content" data-gsap="hero-text">
+          <div class="hero-tag">
+            <span class="tag-icon">🌞</span>
+            <span class="tag-text">J&K Subsidy Active (Up to 78,000 INR)</span>
+          </div>
+          <h1 class="hero-title">Empowering the Valley with Clean, Resilient Energy</h1>
+          <p class="hero-subtitle">
+            Say goodbye to winter power cuts and soaring electricity bills. Kashmir Solar Power offers snow-resilient smart hybrid systems engineered specifically for the local climate.
+          </p>
+          <div class="hero-actions">
+            <a href="#calculator" class="btn btn-primary">Calculate Your Savings</a>
+            <a href="#contact" class="btn btn-outline">Schedule Consultation</a>
+          </div>
+        </div>
+        <div class="hero-visual-wrapper" data-gsap="hero-image">
+          <div class="hero-image-parallax">
+            <img src="hero-kashmir.png" alt="Solar panels on a Kashmiri home with snow-capped Himalayan mountains" class="hero-vector-graphic">
+          </div>
+          <div class="hero-image-overlay"></div>
+          <div class="hero-shimmer"></div>
+        </div>
+      </div>
+
+      <!-- Floating animated particles for hero -->
+      <div class="hero-particles" id="heroParticles"></div>
+    </section>
+
+    <!-- Core Benefits / Why Kashmir Solar -->
+    <section id="benefits" class="benefits-section" data-gsap="section">
+      <div class="section-header">
+        <span class="section-subtitle">Engineered for J&K</span>
+        <h2 class="section-title">Why Kashmir Homes are Going Solar</h2>
+        <div class="title-bar"></div>
+      </div>
+      
+      <div class="benefits-grid">
+        <!-- Benefit Card 1 -->
+        <div class="benefit-card" data-gsap="card" data-gsap-delay="0">
+          <div class="card-icon-wrapper blue">
+            <!-- Customized snowflake and battery SVG icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="card-icon">
+              <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+              <path d="M2 12h20M20 7l-3 5 3 5M4 7l3 5-3 5" />
+            </svg>
+          </div>
+          <h3>Winter Outage Resilience</h3>
+          <p>
+            Our specialized hybrid battery backup systems seamlessly activate during winter power outages. Stay cozy, keep lights on, and power essential appliances even during heavy snowfalls.
+          </p>
+        </div>
+
+        <!-- Benefit Card 2 -->
+        <div class="benefit-card" data-gsap="card" data-gsap-delay="0.15">
+          <div class="card-icon-wrapper green">
+            <!-- Customized bill/rupee SVG icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="card-icon">
+              <rect x="2" y="4" width="20" height="16" rx="2" />
+              <line x1="12" y1="8" x2="12" y2="16" />
+              <path d="M15 10c0-1.5-1.5-2-3-2s-3 .5-3 2 1.5 2 3 2 3 .5 3 2-1.5 2-3 2-3-.5-3-2" />
+            </svg>
+          </div>
+          <h3>Cut Bills Up to 90%</h3>
+          <p>
+            Harness the sun's energy to slash your monthly JKPDD electricity bill. Combined with government net-metering, your system pays for itself in just 4 to 5 years, delivering free energy for decades.
+          </p>
+        </div>
+
+        <!-- Benefit Card 3 -->
+        <div class="benefit-card" data-gsap="card" data-gsap-delay="0.3">
+          <div class="card-icon-wrapper yellow">
+            <!-- Specialized roof panel SVG icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="card-icon">
+              <path d="M3 20h18M12 4l9 8H3z" />
+              <path d="M7 12v6M12 10v8M17 12v6" />
+            </svg>
+          </div>
+          <h3>Heavy Snow-Load Racks</h3>
+          <p>
+            We install custom high-grade aluminum mounting structures with highly-optimized tilts. These encourage snow to slide right off, preserving winter generation and withstanding harsh valley winds.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Solar Savings Calculator -->
+    <section id="calculator" class="calculator-section" data-gsap="section">
+      <div class="calculator-container">
+        <div class="calculator-info">
+          <span class="section-subtitle">Real-Time Estimations</span>
+          <h2>Instant Savings Estimator</h2>
+          <p>
+            Discover your rooftop solar potential! Use our interactive tool tailored specifically for solar radiation levels, power tariffs, and subsidy rules across Jammu & Kashmir.
+          </p>
+          <div class="calculator-guide">
+            <div class="guide-item">
+              <span class="guide-number">1</span>
+              <div>
+                <h4>Select Installation Type</h4>
+                <p>Residential homes enjoy higher subsidies, while commercial properties unlock tax benefits.</p>
+              </div>
+            </div>
+            <div class="guide-item">
+              <span class="guide-number">2</span>
+              <div>
+                <h4>Adjust Monthly Bill</h4>
+                <p>Move the slider or type in your typical monthly power bill in Indian Rupees (INR).</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Calculator Form & Dashboard Panel -->
+        <div class="calculator-widget">
+          <div class="widget-inputs">
+            <!-- Connection Type Selector -->
+            <div class="input-group">
+              <label class="input-label">Installation Type</label>
+              <div class="radio-toggle-group">
+                <input type="radio" id="typeResidential" name="connectionType" value="residential" checked>
+                <label for="typeResidential">Residential</label>
+
+                <input type="radio" id="typeCommercial" name="connectionType" value="commercial">
+                <label for="typeCommercial">Commercial</label>
+              </div>
+            </div>
+
+            <!-- Bill Input Slider -->
+            <div class="input-group">
+              <div class="label-row">
+                <label for="billRange" class="input-label">Monthly Electricity Bill</label>
+                <div class="bill-badge">₹ <span id="billValText">4,000</span></div>
+              </div>
+              <input type="range" id="billRange" min="500" max="30000" step="500" value="4000" class="custom-slider">
+              <div class="slider-labels">
+                <span>₹500</span>
+                <span>₹15,000</span>
+                <span>₹30,000+</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dynamic Output Grid -->
+          <div class="widget-outputs">
+            <h3 class="outputs-header">Estimated System Specs</h3>
+            
+            <div class="outputs-grid">
+              <div class="output-tile">
+                <span class="tile-label">Recommended Capacity</span>
+                <span class="tile-value" id="outCapacity">--</span>
+              </div>
+              <div class="output-tile">
+                <span class="tile-label">Solar Panels Needed</span>
+                <span class="tile-value" id="outPanels">--</span>
+              </div>
+              <div class="output-tile highlight-green">
+                <span class="tile-label">Annual Savings</span>
+                <span class="tile-value" id="outAnnualSavings">--</span>
+              </div>
+              <div class="output-tile">
+                <span class="tile-label">Est. Payback Period</span>
+                <span class="tile-value" id="outPayback">--</span>
+              </div>
+            </div>
+
+            <!-- Environmental Impact Card -->
+            <div class="eco-impact-card">
+              <span class="eco-icon">🌳</span>
+              <div class="eco-details">
+                <h4>Your Green Impact</h4>
+                <p>Equates to planting <strong id="outTrees">--</strong> mature trees and saving <strong id="outCarbon">--</strong> kg of CO₂ emission every single year.</p>
+              </div>
+            </div>
+
+            <!-- Subsidy Notification Alert -->
+            <div class="subsidy-alert" id="subsidyBox">
+              <span class="alert-pulse"></span>
+              <p>Estimated central subsidy: <strong>₹ <span id="outSubsidy">--</span></strong> (PM Surya Ghar scheme).</p>
+            </div>
+
+            <div class="calc-actions">
+              <a href="#contact" class="btn btn-primary btn-block">Lock In J&K Government Subsidy</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Solar Solutions Showcase -->
+    <section id="products" class="products-section" data-gsap="section">
+      <div class="section-header">
+        <span class="section-subtitle">Tailored Systems</span>
+        <h2 class="section-title">Our Premium Solar Solutions</h2>
+        <div class="title-bar"></div>
+      </div>
+
+      <div class="products-grid">
+        <!-- Product 1 -->
+        <div class="product-card" data-gsap="card" data-gsap-delay="0">
+          <div class="product-badge">Most Popular</div>
+          <div class="product-image-placeholder blue-grad">
+            <!-- Inline elegant solar home icon representation -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" class="prod-svg">
+              <path d="M20 70 L50 35 L80 70 Z" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" />
+              <rect x="35" y="15" width="30" height="20" rx="3" fill="#3c903a" />
+              <line x1="50" y1="15" x2="50" y2="35" stroke="#ffffff" stroke-width="2" />
+              <line x1="35" y1="25" x2="65" y2="25" stroke="#ffffff" stroke-width="2" />
+              <rect x="42" y="55" width="16" height="25" fill="#ffffff" />
+            </svg>
+          </div>
+          <div class="product-body">
+            <h3>Eco-Home Hybrid System</h3>
+            <p class="product-desc">
+              Comes equipped with premium monocrystalline panels and a smart lithium battery storage backup. Engineered to power lighting, Wi-Fi, television, and heating during valley blackouts.
+            </p>
+            <ul class="product-features">
+              <li>✨ Auto-switch transfer system (&lt; 10ms)</li>
+              <li>❄️ Anti-reflective snow-sliding glass</li>
+              <li>🔋 5 to 10 Years battery warranty options</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline btn-block">Request Pricing</a>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card" data-gsap="card" data-gsap-delay="0.15">
+          <div class="product-image-placeholder green-grad">
+            <!-- Inline industrial panel icon representation -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" class="prod-svg">
+              <rect x="15" y="25" width="70" height="50" rx="4" fill="none" stroke="#ffffff" stroke-width="4" />
+              <line x1="15" y1="50" x2="85" y2="50" stroke="#ffffff" stroke-width="3" />
+              <line x1="38" y1="25" x2="38" y2="75" stroke="#ffffff" stroke-width="3" />
+              <line x1="62" y1="25" x2="62" y2="75" stroke="#ffffff" stroke-width="3" />
+              <circle cx="50" cy="12" r="6" fill="#f39c12" />
+            </svg>
+          </div>
+          <div class="product-body">
+            <h3>Commercial Grid-Tied System</h3>
+            <p class="product-desc">
+              High-efficiency solar solutions optimized for local hotels, educational institutions, cold storages, and commercial properties. Drastically reduce overhead operational costs.
+            </p>
+            <ul class="product-features">
+              <li>📈 Access net-metering credit structure</li>
+              <li>⚡ Subsidies and accelerated depreciation</li>
+              <li>🛠️ Complete J&K compliance approvals</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline btn-block">Request Proposal</a>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card" data-gsap="card" data-gsap-delay="0.3">
+          <div class="product-image-placeholder yellow-grad">
+            <!-- Inline solar agriculture water pump icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" class="prod-svg">
+              <circle cx="50" cy="35" r="20" fill="none" stroke="#ffffff" stroke-width="4" />
+              <path d="M50 15 L50 55 M30 35 L70 35" stroke="#ffffff" stroke-width="3" />
+              <path d="M20 75 C 35 65, 65 65, 80 75" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" />
+              <path d="M30 85 C 40 78, 60 78, 70 85" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" />
+            </svg>
+          </div>
+          <div class="product-body">
+            <h3>Valley Agri Solar Pumps</h3>
+            <p class="product-desc">
+              Reliable, standalone off-grid solar-powered water pumping systems. Perfect for apple and saffron orchards, ensuring smooth, fuel-free field irrigation and continuous farming crop care.
+            </p>
+            <ul class="product-features">
+              <li>🚜 Operates 100% fuel-free</li>
+              <li>💧 Heavy-duty submersible AC/DC pumps</li>
+              <li>🌤️ High low-light performance output</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline btn-block">Consult Agri-Expert</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section id="faq" class="faq-section" data-gsap="section">
+      <div class="section-header">
+        <span class="section-subtitle">Got Questions?</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <div class="title-bar"></div>
+      </div>
+
+      <div class="faq-accordion-wrapper">
+        <!-- Accordion Item 1 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Do solar panels work during heavy Kashmiri snow?</span>
+            <span class="faq-chevron"></span>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Yes! We angle our high-grade mounting brackets (typically at 35°–45° tilts) so snow naturally slides off during clear intervals. Furthermore, light reflecting off the surrounding white snow actually triggers a "bifacial amplification boost" in modern solar panels, generating substantial electricity even in cold winter months!
+            </p>
+          </div>
+        </div>
+
+        <!-- Accordion Item 2 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>What government subsidies are currently active in Jammu & Kashmir?</span>
+            <span class="faq-chevron"></span>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Under the Central PM Surya Ghar Muft Bijli Yojana, residential installations receive direct subsidies into their bank accounts. You can get up to <strong>₹33,000</strong> for a 1 kW system, <strong>₹66,000</strong> for a 2 kW system, and a capped maximum of <strong>₹78,000</strong> for 3 kW and higher systems. Our local team takes care of all paperwork, from application to release of funds!
+            </p>
+          </div>
+        </div>
+
+        <!-- Accordion Item 3 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>What happens during a scheduled winter grid blackout?</span>
+            <span class="faq-chevron"></span>
+          </button>
+          <div class="faq-answer">
+            <p>
+              For standard grid-tied setups, regulations mandate systems shut down to protect utility workers. However, with our popular **Smart Hybrid Solution**, your system instantly isolates your house from the grid (in less than 10 milliseconds) and draws power from your charged battery bank. You will barely notice a flicker while maintaining full essential power.
+            </p>
+          </div>
+        </div>
+
+        <!-- Accordion Item 4 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>What is net metering and is it supported by JKPDD?</span>
+            <span class="faq-chevron"></span>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Absolutely! The Jammu & Kashmir Power Development Department (JKPDD) fully supports net-metering. When your panels produce excess power (especially during sunny summer days), it is fed back into the grid, turning your meter backward. At the end of the month, you only pay for the "net" difference. If you feed in surplus power, it offsets future bills!
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action / Quote Form -->
+    <section id="contact" class="contact-section" data-gsap="section">
+      <div class="contact-card-wrapper">
+        <div class="contact-details">
+          <span class="badge-glowing">⚡ Limited Slots for J&K Subsidy</span>
+          <h2>Claim Your Clean Energy Consultation</h2>
+          <p>
+            Drop us your details! Our Srinagar-based solar engineers will run a detailed, bespoke site analysis using satellite imagery to design your perfect solar solution.
+          </p>
+
+          <div class="contact-info-list">
+            <div class="info-item">
+              <span class="info-icon">📍</span>
+              <div>
+                <h4>Main Office</h4>
+                <p>Chadoora, Budgam, Jammu &amp; Kashmir</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon">📞</span>
+              <div>
+                <h4>Call Our Support</h4>
+                <p>+91 7006919297</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon">📧</span>
+              <div>
+                <h4>Email US</h4>
+                <p>support@kashmirsolar.com</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Clean Interactive Form -->
+        <div class="contact-form-panel">
+          <form id="quoteForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="userName">Full Name</label>
+                <input type="text" id="userName" placeholder="Shahid Dar" required>
+              </div>
+              <div class="form-group">
+                <label for="userPhone">Phone Number</label>
+                <input type="tel" id="userPhone" placeholder="+91 XXXXX XXXXX" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="userEmail">Email Address</label>
+              <input type="email" id="userEmail" placeholder="shahid@example.com" required>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="userDistrict">District</label>
+                <select id="userDistrict" required>
+                  <option value="" disabled selected>Select District</option>
+                  <option value="srinagar">Srinagar</option>
+                  <option value="budgam">Budgam</option>
+                  <option value="anantnag">Anantnag</option>
+                  <option value="baramulla">Baramulla</option>
+                  <option value="pulwama">Pulwama</option>
+                  <option value="kupwara">Kupwara</option>
+                  <option value="ganderbal">Ganderbal</option>
+                  <option value="kulgam">Kulgam</option>
+                  <option value="shopian">Shopian</option>
+                  <option value="bandipora">Bandipora</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="systemSelect">Preferred Solution</label>
+                <select id="systemSelect" required>
+                  <option value="residential" selected>Eco-Home Hybrid</option>
+                  <option value="commercial">Commercial Grid-Tied</option>
+                  <option value="agriculture">Valley Agri Pump</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="userMessage">Message / Roof Details (Optional)</label>
+              <textarea id="userMessage" rows="4" placeholder="Tell us about your roof size, daily power cuts, or specific load needs..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block" id="formSubmitBtn">
+              <span class="btn-text">Submit Request</span>
+              <span class="spinner" id="formSpinner"></span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Interactive Form Success Modal -->
+  <div class="modal-overlay" id="successModal">
+    <div class="modal-card">
+      <div class="modal-success-icon">✓</div>
+      <h2>Inquiry Successfully Received!</h2>
+      <p>
+        Thank you! A local کشمیر Solar Power engineer will call you back within 24 hours to schedule your free satellite-based site solar estimation.
+      </p>
+      <button class="btn btn-primary" id="closeModalBtn">Back to Site</button>
+    </div>
+  </div>
+
+  <!-- Footer Section -->
+  <footer class="main-footer">
+    <div class="footer-container">
+      <div class="footer-brand-column">
+        <img src="logo.svg" alt="Kashmir Solar Power Logo" class="footer-logo">
+        <p class="footer-bio">
+          Pioneering clean, dependable, and resilient energy systems tailored for the distinct environment and geography of the Kashmir Valley.
+        </p>
+      </div>
+
+      <div class="footer-links-column">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#benefits">Why Solar</a></li>
+          <li><a href="#calculator">Savings Calculator</a></li>
+          <li><a href="#products">Solutions</a></li>
+          <li><a href="#faq">FAQs</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-column">
+        <h4>Government Links</h4>
+        <ul>
+          <li><a href="https://pmsuryaghar.gov.in" target="_blank" rel="noopener">PM Surya Ghar Portal</a></li>
+          <li><a href="https://jakega.jk.gov.in" target="_blank" rel="noopener">JAKEDA J&K Government</a></li>
+          <li><a href="https://jkpdd.gov.in" target="_blank" rel="noopener">JKPDD Official Website</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-bottom-container">
+        <p>&copy; 2026 Kashmir Solar Power. All rights reserved.</p>
+        <p class="designed-by">Designed with ❤️ for clean valley skies.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Core Javascript File -->
+  <script src="app.js"></script>
+</body>
+</html>
